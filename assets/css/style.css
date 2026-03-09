@@ -1,0 +1,111 @@
+
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.bg-login {
+    background: linear-gradient(135deg, #1a237e 0%, #0d6efd 100%);
+}
+
+.login-icon {
+    animation: pulse-icon 2s infinite;
+}
+
+@keyframes pulse-icon {
+    0%, 100% { transform: scale(1); }
+    50%       { transform: scale(1.08); }
+}
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.navbar-brand {
+    font-size: 1.1rem;
+    letter-spacing: 0.3px;
+}
+
+.stat-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1) !important;
+}
+
+.stat-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.bg-primary-soft  { background-color: rgba(13,110,253,0.12); }
+.bg-success-soft  { background-color: rgba(25,135,84,0.12); }
+.bg-info-soft     { background-color: rgba(13,202,240,0.12); }
+.bg-warning-soft  { background-color: rgba(255,193,7,0.15); }
+.bg-danger-soft   { background-color: rgba(220,53,69,0.12); }
+
+.card {
+    border-radius: 12px !important;
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.produk-grid {
+    min-height: 200px;
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.produk-card {
+    border-radius: 10px !important;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.produk-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1) !important;
+    border-color: #0d6efd !important;
+}
+
+.table th {
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+}
+
+.table td {
+    font-size: 0.88rem;
+    vertical-align: middle;
+}
+
+.badge {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.footer {
+    margin-top: auto;
+}
+
+::-webkit-scrollbar       { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 3px; }
+::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #a0a0a0; }
+
+@media (max-width: 576px) {
+    .container-fluid { padding: 0.75rem !important; }
+    .stat-icon { width: 44px; height: 44px; }
+}
